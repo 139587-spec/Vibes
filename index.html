@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>What's Your Personality?</title>
+  <title>Want to find out yourPersonality???</title>
 
   <style>
     * {
@@ -20,20 +20,22 @@
       padding: 20px;
       font-family: Arial, sans-serif;
       color: #30304a;
-      background: linear-gradient(135deg, #fce4ec, #e8e4ff, #dff4ff);
+      background: linear-gradient(135deg, #f0e4fc, #ffe4fa, #f1ffdf);
     }
 
     .container {
-      width: 100%;
-      max-width: 600px;
-      padding: 35px;
+      width: 95%;
+      max-width: 900px;
+      min-height: 550px;
+      padding: 55px;
       text-align: center;
       background: white;
-      border-radius: 22px;
+      border-radius: 30px;
       box-shadow: 0 10px 30px rgba(50, 40, 90, 0.12);
     }
 
     h1 {
+      font-size: 38px;
       margin-top: 0;
       color: #6655a8;
     }
@@ -58,7 +60,7 @@
     }
 
     button:hover {
-      background: #7460c2;
+      background: #c260b5;
       transform: translateY(-2px);
     }
 
@@ -69,7 +71,7 @@
     }
 
     .answer:hover {
-      background: #ded7ff;
+      background: #d7fff7;
     }
 
     .hidden {
@@ -115,11 +117,10 @@
 
     <!-- Welcome screen -->
     <section id="home">
-      <h1>✨ What's Your Personality?</h1>
+      <h1>✨✨✨✨ Want to find out your Personality???</h1>
 
       <p>
-        Answer five fun questions and discover which personality
-        type matches you best!
+        Answer five really quick questions to be able to discover your unique personality!!
       </p>
 
       <button onclick="startQuiz()">Start Quiz</button>
@@ -143,7 +144,7 @@
     <!-- Results screen -->
     <section id="result" class="hidden">
 
-      <p>You got...</p>
+      <p>You got......drumrolllll</p>
 
       <div class="result-emoji" id="result-emoji"></div>
 
@@ -163,37 +164,37 @@
 
     const questions = [
       {
-        question: "1. What is your ideal weekend?",
+        question: "1. What is your type of weekend?",
         answers: [
-          { text: "Making art or creating something", type: "creative" },
+          { text: "creating something, could be anything really", type: "creative" },
           { text: "Going somewhere new", type: "adventurer" },
-          { text: "Reading or relaxing at home", type: "thinker" },
-          { text: "Hanging out with friends", type: "social" }
+          { text: "relaxing at home, homebody", type: "thinker" },
+          { text: "being a social butterfly with your friends", type: "social" }
         ]
       },
 
       {
-        question: "2. How do you solve a problem?",
+        question: "2. How do you tackle a problem?",
         answers: [
-          { text: "Think of a creative solution", type: "creative" },
-          { text: "Try different things until something works", type: "adventurer" },
+          { text: "Come up with a creative solution on the whim", type: "creative" },
+          { text: "Try things until something works", type: "adventurer" },
           { text: "Think carefully before deciding", type: "thinker" },
-          { text: "Ask others for their ideas", type: "social" }
+          { text: "Discuss with others about their ideas", type: "social" }
         ]
       },
 
       {
         question: "3. Which place would you rather visit?",
         answers: [
-          { text: "An art museum", type: "creative" },
-          { text: "A mountain or a new city", type: "adventurer" },
-          { text: "A quiet library", type: "thinker" },
-          { text: "A busy festival", type: "social" }
+          { text: "An art museum of some kind", type: "creative" },
+          { text: "An ambitious mountain or a new city ", type: "adventurer" },
+          { text: "A calm and quiet library", type: "thinker" },
+          { text: "A chaotic festival", type: "social" }
         ]
       },
 
       {
-        question: "4. Which word describes you best?",
+        question: "4. Which word do YOU think describes YOU?",
         answers: [
           { text: "Imaginative", type: "creative" },
           { text: "Adventurous", type: "adventurer" },
@@ -205,9 +206,9 @@
       {
         question: "5. What do you enjoy most?",
         answers: [
-          { text: "Expressing my ideas", type: "creative" },
-          { text: "Trying new experiences", type: "adventurer" },
-          { text: "Learning and discovering things", type: "thinker" },
+          { text: "Expressing your wonderful ideas", type: "creative" },
+          { text: "Trying new experiences overall", type: "adventurer" },
+          { text: "Discovering things, like learning", type: "thinker" },
           { text: "Spending time with people", type: "social" }
         ]
       }
@@ -220,26 +221,26 @@
 
       creative: {
         title: "The Creative Dreamer",
-        emoji: "🎨",
-        description: "You are imaginative, curious, and full of ideas! You love expressing yourself and seeing the world in unique ways."
+        emoji: "🎨🎨🎨",
+        description: "You are imaginative and crazy full of ideas! You love expressing yourself and seeing the world in unique ways! GO YOUU"
       },
 
       adventurer: {
         title: "The Adventurer",
-        emoji: "🌍",
-        description: "You are brave, energetic, and curious! You enjoy exploring new places, trying new things, and making exciting memories."
+        emoji: "🌍🌍🌍",
+        description: "You are a brave soul! You enjoy exploring new places and most of all and making all sorts of exciting memories!"
       },
 
       thinker: {
         title: "The Quiet Thinker",
-        emoji: "🌙",
-        description: "You are thoughtful, observant, and reflective. You enjoy learning, thinking deeply, and taking time to understand the world."
+        emoji: "🌙🌙🌙",
+        description: "You are thoughtful but in a cute way. You enjoy learning and taking time to understand the world!!"
       },
 
       social: {
         title: "The Social Butterfly",
-        emoji: "☀️",
-        description: "You are friendly, outgoing, and caring! You love connecting with others and making people feel welcome."
+        emoji: "☀️☀️☀️",
+        description: "You are friendly and a joy to be around! You love connecting with others and making people feel welcome, YASSS"
       }
 
     };

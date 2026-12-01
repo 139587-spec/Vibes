@@ -138,6 +138,9 @@
       <h2 id="question-text"></h2>
 
       <div id="answer-buttons"></div>
+      <button id="back-button" onclick="previousQuestion()" class="hidden">
+     ← Previous Question
+</button>
 
     </section>
 
@@ -161,7 +164,22 @@
   <script>
 
     // Five quiz questions with four answer choices each.
+function previousQuestion() {
 
+  if (currentQuestion > 0) {
+
+    currentQuestion--;
+
+    
+    const previousAnswer = selectedAnswers[currentQuestion];
+
+    scores[previousAnswer]--;
+
+    showQuestion();
+
+  }
+
+}
     const questions = [
       {
         question: "1. What is your type of weekend?",
@@ -249,7 +267,7 @@
     // Keep track of the current question and scores.
 
     let currentQuestion = 0;
-
+    let selectedAnswers = [];
     let scores = {};
 
 
@@ -276,6 +294,7 @@
       quiz.classList.remove("hidden");
 
       showQuestion();
+      selectedAnswers = [];
     }
 
 
@@ -314,6 +333,10 @@
 
       });
 
+    document.getElementById("back-button").classList.toggle(
+    "hidden",
+    currentQuestion === 0
+    );
     }
 
 
@@ -321,21 +344,19 @@
 
     function selectAnswer(type) {
 
-      scores[type]++;
+  selectedAnswers[currentQuestion] = type;
 
-      currentQuestion++;
+  scores[type]++;
 
-      if (currentQuestion < questions.length) {
+  currentQuestion++;
 
-        showQuestion();
+  if (currentQuestion < questions.length) {
+    showQuestion();
+  } else {
+    showResult();
+  }
 
-      } else {
-
-        showResult();
-
-      }
-
-    }
+}
 
 
     // Calculate and display the personality result.

@@ -155,6 +155,7 @@
 
       <p id="result-description"></p>
 
+      <button onclick="shareResult()">Share My Result!!</button>
       <button onclick="startQuiz()">Restart Quiz</button>
 
     </section>
@@ -376,6 +377,16 @@ function previousQuestion() {
       }
 
       const personality = personalities[winningType];
+      
+      const backgroundColors = {
+  
+        creative: "linear-gradient(135deg, #fce4ec, #e1bee7)",
+        adventurer: "linear-gradient(135deg, #fff3cd, #ffccbc)",
+        thinker: "linear-gradient(135deg, #dbeafe, #c7d2fe)",
+        social: "linear-gradient(135deg, #dcfce7, #bbf7d0)"
+      };
+
+      document.body.style.background = backgroundColors[winningType];
 
       quiz.classList.add("hidden");
 
@@ -391,6 +402,27 @@ function previousQuestion() {
         personality.description;
 
     }
+
+function shareResult() {
+
+  const title =
+    document.getElementById("result-title").textContent;
+
+  const description =
+    document.getElementById("result-description").textContent;
+
+  const shareText =
+    "My personality result is: " + title + "\n" + description;
+
+  navigator.clipboard.writeText(shareText)
+    .then(function() {
+      alert("Your personality result has been copied! 🎉");
+    })
+    .catch(function() {
+      alert("Sorry, copying your result did not work.");
+    });
+
+}
 
   </script>
 
